@@ -1,0 +1,18 @@
+name = "sentio-music"
+main = "src/index.ts"
+compatibility_date = "2025-06-01"
+
+[assets]
+directory = "./public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "sentio-music-db"
+database_id = "PASTE_YOUR_DATABASE_ID_HERE"   # from: npx wrangler d1 create sentio-music-db
+migrations_dir = "migrations"
+
+[vars]
+HASH_TEST = "1"   # set to "0" after you confirm login hashing works on the free plan
+
+[observability]
+enabled = true
